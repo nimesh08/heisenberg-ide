@@ -1,0 +1,30 @@
+# Heisenberg IDE — gitignore
+# Author: Nimesh Cheedella <chnimesh0808@gmail.com>
+# SPDX-License-Identifier: Apache-2.0
+
+# Build outputs
+out-heisenberg-web-min/
+out/
+build/upstream-checkout/
+dist/
+
+# Node / Yarn (upstream uses yarn 1)
+node_modules/
+.yarn/
+.yarnrc.yml
+.pnp.*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Local environment
+.env
+.env.local

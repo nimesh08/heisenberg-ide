@@ -1,0 +1,27 @@
+Heisenberg IDE
+==============
+
+This software is a derivative work of Visual Studio Code by Microsoft Corporation.
+
+Upstream baseline:
+  Repository:  https://github.com/microsoft/vscode
+  Tag:         1.124.2
+  Commit SHA:  6928394f91b684055b873eecb8bc281365131f1c
+
+The upstream-derived portions of this software remain licensed under the MIT
+License (see LICENSE-MIT). All Heisenberg-authored modifications and new files
+under the following paths are licensed under the Apache License, Version 2.0
+(see LICENSE-APACHE):
+
+  src/vs/heisenberg/**
+  extensions/heisenberg-*/**
+  build/heisenberg/**
+  patches/**
+  resources/heisenberg/**
+  webviews/**
+
+Heisenberg-authored portions copyright 2026 Nimesh Cheedella.
+Microsoft, Visual Studio, Visual Studio Code, and related trademarks are the
+property of Microsoft Corporation. The Heisenberg IDE is not affiliated with
+or endorsed by Microsoft. The official Microsoft product names, logos, and
+marketplace are removed in this fork.

@@ -1,0 +1,31 @@
+# Heisenberg IDE — License
+
+This repository is dual-licensed.
+
+## Upstream-derived files (MIT)
+
+All files inherited from [microsoft/vscode](https://github.com/microsoft/vscode) at the baseline pinned in [`upstream-baseline.txt`](upstream-baseline.txt) remain licensed under the MIT License. See [`LICENSE-MIT`](LICENSE-MIT).
+
+## Heisenberg-authored files (Apache-2.0)
+
+All files under the following paths are authored by Nimesh Cheedella for the Heisenberg project and licensed under the Apache License, Version 2.0:
+
+- `src/vs/heisenberg/**`
+- `extensions/heisenberg-*/**`
+- `build/heisenberg/**`
+- `patches/**`
+- `resources/heisenberg/**`
+- `webviews/**`
+
+See [`LICENSE-APACHE`](LICENSE-APACHE).
+
+Each Heisenberg-authored source file carries an SPDX identifier:
+
+```
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Nimesh Cheedella
+```
+
+## Attribution
+
+See [`NOTICE`](NOTICE) for upstream attribution and the precise pinned baseline.
